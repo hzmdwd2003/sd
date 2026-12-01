@@ -41,11 +41,29 @@ function waText(form){
   return lines.join('\n');
 }
 
-$$('[data-whatsapp]').forEach(a=>{
-  const msg=isEN()?'Hello SD Airport Transfer, I would like to request a transfer.':'Hallo SD Flughafentransfer, ich möchte eine Fahrt anfragen.';
+function pushGtmEvent(eventName,details={}){
+  window.dataLayer=window.dataLayer||[];
+  window.dataLayer.push({event:eventName,...details});
+}
+
+$('[data-whatsapp]').forEach(a=>{
+  const en=isEN();
+  const msg=en?'Hello SD Airport Transfer, I would like to request a transfer.':'Hallo SD Flughafentransfer, ich möchte eine Fahrt anfragen.';
   a.href=`https://wa.me/${SD.whatsapp}?text=${encodeURIComponent(msg)}`;
   a.target='_blank';a.rel='noopener';
-  a.addEventListener('click',()=>trackAdsConversion('whatsapp_click'));
+  a.classList.add('btn-whatsapp');
+  a.textContent=en?'Request price via WhatsApp':'Jetzt Preis per WhatsApp anfragen';
+  a.setAttribute('data-gtm-event','whatsapp_price_request');
+  a.setAttribute('aria-label',en?'Request price via WhatsApp':'Jetzt Preis per WhatsApp anfragen');
+  a.addEventListener('click',()=>{
+    pushGtmEvent('whatsapp_price_request',{
+      event_category:'lead',
+      event_label:'whatsapp_cta_click',
+      page_path:location.pathname,
+      button_text:(a.textContent||'').trim()
+    });
+    trackAdsConversion('whatsapp_click');
+  });
 });
 
 $$('[data-inquiry-form]').forEach(form=>{
@@ -60,6 +78,11 @@ $$('[data-inquiry-form]').forEach(form=>{
   });
   form.addEventListener('submit',e=>{
     e.preventDefault();
+    pushGtmEvent('whatsapp_form_submit',{
+      event_category:'lead',
+      event_label:'inquiry_form_submit',
+      page_path:location.pathname
+    });
     trackAdsConversion('inquiry_form_submit');
     window.open(`https://wa.me/${SD.whatsapp}?text=${encodeURIComponent(waText(form))}`,'_blank','noopener');
   });
@@ -86,14 +109,7 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
   if(!en){
     $$('a,button').forEach(el=>{
       const t=(el.textContent||'').trim();
-      const map={
-        'Jetzt anfragen':'Jetzt kostenlos anfragen',
-        'Direkt per WhatsApp':'Kostenlos Ihre Fahrt anfragen',
-        'Jetzt auf WhatsApp anfragen':'Kostenlos per WhatsApp anfragen',
-        'Preis per WhatsApp anfragen':'Kostenlos Preis anfragen',
-        'Fahrt anfragen':'Kostenlos Fahrt anfragen',
-        'XL-Preis anfragen':'XL-Preis kostenlos anfragen'
-      };
+      const map={};
       if(map[t]) el.textContent=map[t];
     });
   }
