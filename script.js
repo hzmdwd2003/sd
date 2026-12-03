@@ -156,14 +156,35 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
   `;
   document.head.appendChild(style);
 
-  const heroActions=$('.page-hero .hero-actions');
-  if(heroActions && !$('.sd-rating-mini')){
-    const rating=document.createElement('a');
-    rating.className='sd-rating-mini';
-    rating.href='https://www.google.com/maps/search/?api=1&query=SD%20Flughafentransfer%20Skyline%20Drive%20GmbH';
-    rating.target='_blank';rating.rel='noopener';
-    rating.innerHTML=en?'<b>★★★★★</b><span>5/5 on Google · Read reviews</span>':'<b>★★★★★</b><span>5/5 bei Google · Rezensionen ansehen</span>';
-    heroActions.insertAdjacentElement('afterend',rating);
+  let heroActions=$('.page-hero .hero-actions') || $('.services-hero .hero-actions');
+  if(!heroActions){
+    const firstHead=$('main .section-head');
+    if(firstHead){
+      heroActions=document.createElement('div');
+      heroActions.className='hero-actions sd-top-actions';
+      firstHead.appendChild(heroActions);
+    }
+  }
+
+  if(heroActions){
+    if(!$('a[href^="tel:"]',heroActions)){
+      const call=document.createElement('a');
+      call.className='btn btn-outline sd-call-top';
+      call.href='tel:+4915567568589';
+      call.textContent=en?'Call now':'Jetzt anrufen';
+      heroActions.appendChild(call);
+      call.addEventListener('click',()=>trackAdsConversion('phone_click'));
+    }
+
+    if(!$('.sd-rating-mini',heroActions)){
+      const rating=document.createElement('a');
+      rating.className='sd-rating-mini';
+      rating.href='https://www.google.com/maps/search/?api=1&query=SD%20Flughafentransfer%20Skyline%20Drive%20GmbH';
+      rating.target='_blank';rating.rel='noopener';
+      rating.setAttribute('aria-label',en?'5 out of 5 stars with more than 30 Google reviews':'5 von 5 Sterne bei mehr als 30 Google Rezensionen');
+      rating.innerHTML=en?'<b>★★★★★</b><span>5/5 · 30+ reviews</span>':'<b>★★★★★</b><span>5/5 · 30+ Rezensionen</span>';
+      heroActions.appendChild(rating);
+    }
   }
 
   const isHome=en ? (location.pathname.endsWith('/en/') || location.pathname.endsWith('/en/index.html')) : (location.pathname==='/' || location.pathname.endsWith('/index.html'));
@@ -193,7 +214,7 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
   section.className='section sd-reviews3';
   section.id=en?'customer-reviews':'kundenbewertungen';
   section.innerHTML=`<div class="wrap">
-    <div class="section-head"><span class="eyebrow">${en?'Customer reviews':'Kundenbewertungen'}</span><h2>${en?'5/5 stars on Google':'5/5 Sterne bei Google'}</h2><p>${en?'Read what our passengers say about their airport transfer experience.':'Lesen Sie, was unsere Fahrgäste über ihren Flughafentransfer sagen.'}</p></div>
+    <div class="section-head"><span class="eyebrow">${en?'Customer reviews':'Kundenbewertungen'}</span><h2>${en?'5/5 stars · 30+ Google reviews':'5/5 Sterne · 30+ Google Rezensionen'}</h2><p>${en?'Read what our passengers say about their airport transfer experience.':'Lesen Sie, was unsere Fahrgäste über ihren Flughafentransfer sagen.'}</p></div>
     <div class="sd-review-grid3">
       <a class="sd-review-card3 featured" href="https://www.google.com/maps/search/?api=1&query=SD%20Flughafentransfer%20Skyline%20Drive%20GmbH" target="_blank" rel="noopener">
         <div class="sd-stars3">★★★★★</div><strong>${en?'5/5 stars on Google':'5/5 Sterne bei Google'}</strong>
@@ -214,7 +235,9 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
     </div>
     <div class="sd-social-row"><div class="sd-social-copy"><strong>${en?'Follow Skyline Drive':'Folgen Sie Skyline Drive'}</strong><span>${en?'Vehicles, updates and airport-transfer insights.':'Fahrzeuge, Einblicke und Neuigkeiten rund um unseren Flughafentransfer.'}</span></div><div class="sd-social-links"><a class="sd-social-link instagram" href="https://www.instagram.com/Skylinedrive_Frankfurt/" target="_blank" rel="noopener">Instagram · @Skylinedrive_Frankfurt</a><span class="sd-social-link facebook pending">Facebook</span></div></div>
   </div>`;
-  $('main')?.appendChild(section);
+  const faq=$('#faq');
+  if(faq) faq.insertAdjacentElement('afterend',section);
+  else $('main')?.appendChild(section);
 
   const slider=$('[data-slider3]',section);
   const slideEls=$$('[data-slide3]',slider);
