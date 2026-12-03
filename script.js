@@ -117,7 +117,7 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
   const style=document.createElement('style');
   style.id='sd-ux-20260822';
   style.textContent=`
-    .sd-rating-mini{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 10px;border-radius:999px;background:rgba(255,255,255,.08);font-size:11px;font-weight:800;color:#fff}
+    .sd-rating-mini{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0!important;min-height:46px;padding:0 14px!important;border-radius:11px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:11px;font-weight:800;color:#fff}
     .sd-rating-mini b{color:#f5b301;letter-spacing:1px}
     .sd-reviews3{background:#f5f6f7;color:#0a1118}
     .sd-reviews3 .section-head{margin-bottom:34px}
