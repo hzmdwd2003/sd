@@ -46,7 +46,7 @@ function pushGtmEvent(eventName,details={}){
   window.dataLayer.push({event:eventName,...details});
 }
 
-$('[data-whatsapp]').forEach(a=>{
+$$('[data-whatsapp]').forEach(a=>{
   const en=isEN();
   const msg=en?'Hello SD Airport Transfer, I would like to request a transfer.':'Hallo SD Flughafentransfer, ich möchte eine Fahrt anfragen.';
   a.href=`https://wa.me/${SD.whatsapp}?text=${encodeURIComponent(msg)}`;
