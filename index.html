@@ -28,7 +28,7 @@
   <meta property="og:description" content="Direkter Flughafentransfer Frankfurt ab 29 € – Festpreis vor Buchung, WhatsApp- oder Telefonanfrage und Abholung nach Vereinbarung."/>
   <meta property="og:image" content="https://sd-flughafentransfer.de/assets/e-class.png"/>
   <link rel="icon" href="assets/sd-mark.png"/>
-  <link rel="stylesheet" href="styles.css?v=18"/>
+  <link rel="stylesheet" href="styles.css?v=19"/>
   <link rel="canonical" href="https://sd-flughafentransfer.de/"/>
   <link rel="alternate" hreflang="de" href="https://sd-flughafentransfer.de/"/>
   <link rel="alternate" hreflang="en" href="https://sd-flughafentransfer.de/en/"/>
@@ -62,6 +62,10 @@
     .flight-note{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:30px;border-radius:20px;background:#071019;color:#fff}
     .flight-note p{color:#b8c3cc;line-height:1.7}
     .flight-note .trust-mini{display:grid;gap:10px}.flight-note .trust-mini span{padding:12px 14px;border:1px solid rgba(255,255,255,.14);border-radius:12px;font-size:13px;font-weight:700}
+    .price-custom-note,.fleet-advice{margin-top:24px;padding:22px;border-radius:16px;border:1px solid #dfe5e9;background:#fff}
+    .price-custom-note{display:grid;gap:8px}.price-custom-note strong,.fleet-advice strong{font-size:18px}.price-custom-note span,.fleet-advice p{color:#687987;font-size:13px;line-height:1.6;margin:0}
+    .price-custom-note .hero-actions,.fleet-advice .hero-actions{margin-top:10px}
+    .fleet-advice{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.15);color:#fff}.fleet-advice p{color:#b9c3cc}
     @media(max-width:900px){.booking-steps,.why-grid{grid-template-columns:1fr 1fr}.flight-note{grid-template-columns:1fr}}
     @media(max-width:680px){.booking-steps,.why-grid{grid-template-columns:1fr}.booking-step,.why-card{padding:20px}.flight-note{padding:22px}}
 
@@ -140,7 +144,7 @@
     "@context":"https://schema.org",
     "@type":"FAQPage",
     "mainEntity":[
-      {"@type":"Question","name":"Was kostet ein Flughafentransfer zum Frankfurt Airport?","acceptedAnswer":{"@type":"Answer","text":"Fahrten aus Frankfurt zum Flughafen Frankfurt starten ab 29 €. Der genaue Preis hängt von Abholort, Ziel, Personenzahl und Fahrzeug ab. Der konkrete Preis wird vor der Buchung genannt."}},
+      {"@type":"Question","name":"Was kostet ein Flughafentransfer zum Frankfurt Airport?","acceptedAnswer":{"@type":"Answer","text":"Fahrten aus Frankfurt zum Flughafen Frankfurt starten ab 29 € pro Fahrzeug und einfacher Fahrt. Der konkrete Preis hängt von Abholort, Ziel und benötigter Fahrzeuggröße ab und wird vor der Buchung bestätigt."}},
       {"@type":"Question","name":"Kann ich einen Flughafentransfer auch kurzfristig buchen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Kurzfristige Anfragen sind je nach Fahrzeug- und Fahrerverfügbarkeit möglich. Am schnellsten erreichen Sie uns per WhatsApp oder telefonisch."}},
       {"@type":"Question","name":"Bekomme ich den Preis vor der Buchung genannt?","acceptedAnswer":{"@type":"Answer","text":"Ja. Der konkrete Preis wird vor Ihrer Bestätigung genannt."}},
       {"@type":"Question","name":"Wie funktioniert die Buchung per WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Abholort, Ziel, Datum und Personenzahl eintragen und die Anfrage direkt in WhatsApp öffnen. Weitere Details können dort abgestimmt werden."}},
@@ -148,7 +152,7 @@
       {"@type":"Question","name":"Gibt es Flughafentransfers mit Kindersitz?","acceptedAnswer":{"@type":"Answer","text":"Ja. Kindersitze können bei der Anfrage angegeben werden."}},
       {"@type":"Question","name":"Was mache ich, wenn wir 8 Personen sind und viel Gepäck haben?","acceptedAnswer":{"@type":"Answer","text":"Für Gruppen bis 8 Personen stehen größere Fahrzeuge wie Vito oder V-Klasse zur Verfügung. Bei besonders viel Gepäck wird vorab geprüft, welches Fahrzeug geeignet ist."}},
       {"@type":"Question","name":"Wie komme ich einfach und günstig zum Frankfurt Flughafen?","acceptedAnswer":{"@type":"Answer","text":"Ein direkter Flughafentransfer bietet Abholung an der vereinbarten Adresse, eine Fahrt ohne Umstieg und einen Preis vor der Buchung. Fahrten aus Frankfurt starten ab 29 €."}},
-      {"@type":"Question","name":"Kann ich auch nachts oder früh morgens zum Flughafen fahren?","acceptedAnswer":{"@type":"Answer","text":"Ja. Früh- und Nachtfahrten sind 24/7 auf Anfrage möglich, abhängig von der aktuellen Verfügbarkeit."}},
+      {"@type":"Question","name":"Kann ich auch nachts oder früh morgens zum Flughafen fahren?","acceptedAnswer":{"@type":"Answer","text":"Ja. Anfragen sind rund um die Uhr möglich und Fahrten werden ebenfalls 24/7 angeboten, abhängig von der aktuellen Fahrzeug- und Fahrerverfügbarkeit."}},
       {"@type":"Question","name":"Wo werde ich am Flughafen abgeholt?","acceptedAnswer":{"@type":"Answer","text":"Der konkrete Treffpunkt wird vor der Abholung direkt abgestimmt. Die Flugnummer hilft bei der Koordination."}},
       {"@type":"Question","name":"Kann ich Hin- und Rückfahrt gleichzeitig buchen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Bei der Anfrage kann direkt eine Rückfahrt ergänzt werden."}},
       {"@type":"Question","name":"Kann ich direkt zu Hause abgeholt werden?","acceptedAnswer":{"@type":"Answer","text":"Ja. Der Transfer kann direkt an der gewünschten Adresse starten und ohne Umstieg zum Ziel führen."}}
@@ -182,7 +186,7 @@
       <div class="page-hero-copy">
         <span class="kicker">Frankfurt · Mannheim · Heidelberg · Flughafentransfer</span>
         <h1>Zum Flughafen.<br/><em>Einfach ab 29 €.</em></h1>
-        <p>Flughafentransfer Frankfurt ab 29 € – direkt, bequem und mit Festpreis vor der Buchung. Abholung in Frankfurt, Neu-Isenburg, Offenbach, Mainz, Wiesbaden, Darmstadt, Mannheim, Heidelberg und Umgebung.</p>
+        <p>Ihr zuverlässiger Transfer zum und vom Flughafen Frankfurt. Direkt, komfortabel und zum garantierten Festpreis – für Frankfurt, Mainz, Wiesbaden, Darmstadt, Mannheim, Heidelberg und Umgebung.</p>
         <div class="hero-actions">
           <a class="btn btn-whatsapp" data-whatsapp>Direkt per WhatsApp</a>
           <a class="btn btn-outline" href="tel:+4915567568589">Jetzt anrufen</a>
@@ -190,7 +194,7 @@
         </div>
         <div class="trust-list">
           <div class="trust-item"><i>✓</i><div><b>Festpreis vor Buchung</b><span>Vor der Fahrt bestätigt.</span></div></div>
-          <div class="trust-item"><i>24</i><div><b>24/7 auf Anfrage</b><span>Je nach Verfügbarkeit.</span></div></div>
+          <div class="trust-item"><i>24</i><div><b>24/7 Fahrten & Anfrage</b><span>Rund um die Uhr erreichbar und Fahrten nach Verfügbarkeit.</span></div></div>
           <div class="trust-item"><i>✈</i><div><b>FRA & HHN</b><span>Direkter Flughafentransfer.</span></div></div>
           <div class="trust-item"><i>1–8</i><div><b>Passendes Fahrzeug</b><span>Nach Personen und Gepäck.</span></div></div>
         </div>
@@ -232,6 +236,55 @@
     </div>
   </section>
 
+<section class="section section-white" id="warum-sd">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Warum SD Flughafentransfer?</span>
+        <h2>Direkt, transparent und persönlich erreichbar.</h2>
+        <p>Für Ihre Flughafenfahrt wissen Sie vor der Buchung, wie der Ablauf aussieht und wie Sie uns erreichen. SD Flughafentransfer ist eine Marke der Skyline Drive GmbH, Friedhofstraße 13, 63263 Neu-Isenburg · HRB 59360 · direkter Ansprechpartner per Telefon und WhatsApp.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card"><h3>Preis vor der Buchung</h3><p>Der konkrete Fahrpreis wird vor Ihrer Bestätigung genannt. So kennen Sie die Kosten vor Fahrtbeginn.</p></article>
+        <article class="why-card"><h3>Direkter Kontakt</h3><p>Anfrage per WhatsApp, Formular oder Telefon – ohne Registrierung und mit direkter Abstimmung Ihrer Fahrt.</p></article>
+        <article class="why-card"><h3>1 bis 8 Personen</h3><p>E-Klasse, Vito oder V-Klasse passend zu Personenzahl und Gepäck. Kindersitze können bei der Anfrage angegeben werden.</p></article>
+        <article class="why-card"><h3>Regionale Abholung</h3><p>Transfers unter anderem aus Frankfurt, Neu-Isenburg, Offenbach, Mainz, Wiesbaden, Darmstadt, Mannheim und Heidelberg.</p></article>
+        <article class="why-card"><h3>24/7 erreichbar & unterwegs</h3><p>Anfragen sind rund um die Uhr möglich. Fahrten bieten wir ebenfalls 24/7 an – abhängig von der aktuellen Fahrzeug- und Fahrerverfügbarkeit.</p></article>
+        <article class="why-card"><h3>Eingeschränkte Mobilität</h3><p>Auch Fahrgäste mit Behinderung oder eingeschränkter Mobilität können unseren Service anfragen. Teilen Sie uns Ihren konkreten Unterstützungsbedarf vorab mit, damit wir die passende Fahrt abstimmen können.</p></article>
+      </div>
+    </div>
+  </section>
+
+<section class="section sd-reviews3" id="kundenbewertungen">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Kundenbewertungen</span>
+        <h2>5/5 Sterne · 30+ Google Rezensionen</h2>
+        <p>Lesen Sie, was unsere Fahrgäste über ihren Flughafentransfer sagen.</p>
+      </div>
+      <div class="sd-review-grid3">
+        <a class="sd-review-card3" href="https://www.google.com/maps/search/?api=1&query=SD%20Flughafentransfer%20Skyline%20Drive%20GmbH" target="_blank" rel="noopener">
+          <div class="sd-stars3">★★★★★</div>
+          <strong>5/5 Sterne bei Google</strong>
+          <p>Öffnen Sie unser Google-Unternehmensprofil und lesen Sie die aktuellen Kundenrezensionen.</p>
+          <span class="review-link">Google Rezensionen ansehen →</span>
+        </a>
+        <article class="sd-review-card3 sd-review-center3">
+          <div class="sd-stars3">★★★★★</div>
+          <blockquote>„Pünktlich, höflich, preiswert. Kann Ich nur empfehlen.“</blockquote>
+          <strong>Mark K.</strong>
+          <small>Google Rezension · 5 Sterne</small>
+        </article>
+        <a class="sd-review-card3" href="https://g.page/r/CQssm-DfUmlzECA/review" target="_blank" rel="noopener">
+          <div class="sd-stars3">★★★★★</div>
+          <strong>Schon mit uns gefahren?</strong>
+          <p>Teilen Sie Ihre Erfahrung direkt auf Google und helfen Sie anderen Fahrgästen bei der Auswahl.</p>
+          <span class="review-link">Google Bewertung abgeben →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
   <section class="section section-white" id="ablauf">
     <div class="wrap">
       <div class="section-head">
@@ -267,32 +320,16 @@
 
   <section class="section section-light" id="transfers">
     <div class="wrap">
-      <div class="section-head"><span class="eyebrow">Unsere Transfers</span><h2>Drei Angebote. Klar getrennt.</h2><p>Frankfurt Flughafen, Frankfurt-Hahn oder XL – wählen Sie die passende Fahrt.</p></div>
+      <div class="section-head"><span class="eyebrow">Unsere Transfers</span><h2>Drei Angebote. Klar erklärt.</h2><p>Wir holen Sie an Ihrer Wunschadresse ab und bringen Sie direkt zum oder vom Flughafen Frankfurt bzw. Frankfurt-Hahn. Ob allein, als Familie oder mit bis zu 8 Personen – Sie erhalten das passende Fahrzeug und Ihren Festpreis vor der Buchung.</p></div>
       <div class="service-grid">
-        <article class="service-card"><div class="service-visual"><img alt="Schwarze E-Klasse für Frankfurt Flughafen Transfer" src="assets/e-class.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>Frankfurt Flughafen</h3><div class="route">FRA Transfer</div><div class="service-price"><span>ab</span><strong>29 €</strong></div><div class="service-meta"><span>1–4 Personen</span><span>2–4 Koffer</span></div><a class="btn btn-dark" href="frankfurt-airport.html">Flughafen Transfer ansehen</a></div></article>
-        <article class="service-card"><div class="service-visual"><img alt="Großraumfahrzeug für Frankfurt-Hahn Transfer" src="assets/sd-v11-hahn.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>Frankfurt-Hahn</h3><div class="route">HHN Transfer</div><div class="service-price"><span>ab</span><strong>89 €</strong></div><div class="service-meta"><span>Direkte Fahrt</span><span>viel Gepäck</span></div><a class="btn btn-dark" href="frankfurt-hahn.html">Hahn Transfer ansehen</a></div></article>
-        <article class="service-card"><div class="service-visual"><img alt="Schwarze V-Klasse für XL Transfer" src="assets/v-class.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>XL Transfer</h3><div class="route">Bis 8 Personen</div><div class="service-price"><span>Preis</span><strong>auf Anfrage</strong></div><div class="service-meta"><span>1–8 Personen</span><span>4–8 Koffer</span></div><a class="btn btn-dark" href="xl-transfer.html">XL Transfer ansehen</a></div></article>
+        <article class="service-card"><div class="service-visual"><img alt="Schwarze E-Klasse für Frankfurt Flughafen Transfer" src="assets/e-class.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>Frankfurt Airport (FRA)</h3><div class="route">Zum oder vom Flughafen</div><div class="service-price"><span>ab</span><strong>29 €</strong></div><div class="service-meta"><span>1–4 Personen</span><span>2–4 Koffer</span><span>Preis pro Fahrzeug</span></div><a class="btn btn-dark" href="frankfurt-airport.html">Flughafen Transfer ansehen</a></div></article>
+        <article class="service-card"><div class="service-visual"><img alt="Großraumfahrzeug für Frankfurt-Hahn Transfer" src="assets/sd-v11-hahn.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>Frankfurt-Hahn (HHN)</h3><div class="route">Zum oder vom Flughafen</div><div class="service-price"><span>ab</span><strong>89 €</strong></div><div class="service-meta"><span>1–4 Personen</span><span>2–4 Koffer</span><span>Preis pro Fahrzeug</span></div><a class="btn btn-dark" href="frankfurt-hahn.html">Hahn Transfer ansehen</a></div></article>
+        <article class="service-card"><div class="service-visual"><img alt="Schwarze V-Klasse für XL Transfer" src="assets/v-class.png" loading="eager" decoding="async"/></div><div class="service-body"><h3>XL Transfer</h3><div class="route">FRA oder HHN</div><div class="service-price"><span>Preis</span><strong>auf Anfrage</strong></div><div class="service-meta"><span>bis 8 Personen</span><span>4–8 Koffer</span><span>größeres Fahrzeug</span></div><a class="btn btn-dark" href="xl-transfer.html">XL Transfer ansehen</a></div></article>
       </div>
     </div>
   </section>
 
-  <section class="section section-white" id="warum-sd">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Warum SD Flughafentransfer?</span>
-        <h2>Direkt, transparent und persönlich erreichbar.</h2>
-        <p>Für Ihre Flughafenfahrt wissen Sie vor der Buchung, wie der Ablauf aussieht und wie Sie uns erreichen. SD Flughafentransfer ist eine Marke der Skyline Drive GmbH, Friedhofstraße 13, 63263 Neu-Isenburg · HRB 59360 · direkter Ansprechpartner per Telefon und WhatsApp.</p>
-      </div>
-      <div class="why-grid">
-        <article class="why-card"><h3>Preis vor der Buchung</h3><p>Der konkrete Fahrpreis wird vor Ihrer Bestätigung genannt. So kennen Sie die Kosten vor Fahrtbeginn.</p></article>
-        <article class="why-card"><h3>Direkter Kontakt</h3><p>Anfrage per WhatsApp, Formular oder Telefon – ohne Registrierung und mit direkter Abstimmung Ihrer Fahrt.</p></article>
-        <article class="why-card"><h3>1 bis 8 Personen</h3><p>E-Klasse, Vito oder V-Klasse passend zu Personenzahl und Gepäck. Kindersitze können bei der Anfrage angegeben werden.</p></article>
-        <article class="why-card"><h3>Regionale Abholung</h3><p>Transfers unter anderem aus Frankfurt, Neu-Isenburg, Offenbach, Mainz, Wiesbaden, Darmstadt, Mannheim und Heidelberg.</p></article>
-        <article class="why-card"><h3>Frühe & späte Fahrten</h3><p>Fahrten sind 24/7 auf Anfrage möglich – abhängig von der aktuellen Fahrzeug- und Fahrerverfügbarkeit.</p></article>
-        <article class="why-card"><h3>Google-Bewertungen</h3><p>Kundenbewertungen sind direkt auf der Website verlinkt und geben einen Einblick in Erfahrungen mit unserem Service.</p></article>
-      </div>
-    </div>
-  </section>
+  
 
   <section class="section section-light" id="abholorte">
     <div class="wrap">
@@ -312,30 +349,32 @@
 
   <section class="section section-white" id="preise">
     <div class="wrap">
-      <div class="section-head left"><span class="eyebrow">Preisübersicht FRA</span><h2>Klare Preisanker zum Frankfurt Flughafen.</h2><p>Der konkrete Festpreis wird vor der Buchung bestätigt.</p></div>
+      <div class="section-head left"><span class="eyebrow">Preisübersicht FRA</span><h2>Klare Preisanker zum Frankfurt Flughafen.</h2><p>Alle genannten Preise gelten pro Fahrzeug und einfacher Fahrt. Sie sind unabhängig von der Personenzahl, solange die gewählte Fahrzeuggröße ausreicht. Wird ein größeres Fahrzeug benötigt, kann der Preis entsprechend höher ausfallen. Den konkreten Festpreis bestätigen wir vor der Buchung.</p></div>
       <div class="price-grid">
-        <article class="price-card"><span>Frankfurt → FRA</span><strong>ab 29 €</strong><small>abhängig vom genauen Abholort</small></article>
-        <article class="price-card"><span>Mainz · Wiesbaden · Darmstadt → FRA</span><strong>ab 39 €</strong><small>direkter Flughafentransfer</small></article>
-        <article class="price-card"><span>Offenbach · Neu-Isenburg · Bad Vilbel → FRA</span><strong>ab 45 €</strong><small>Preis vor Buchung</small></article>
-        <article class="price-card"><span>Taunus · Hochheim · Bad Soden · Kelkheim → FRA</span><strong>ab 45 €</strong><small>abhängig vom genauen Abholort</small></article>
-        <article class="price-card"><span>Hanau · Großkrotzenburg · Wetterau · Aschaffenburg → FRA</span><strong>ab 55 €</strong><small>direkte Fahrt zum Flughafen</small></article>
-        <article class="price-card"><span>Gießen · Marburg · Fulda → FRA</span><strong>ab 69 €</strong><small>Preis vor Buchung</small></article>
-        <article class="price-card"><span>Mannheim · Heidelberg · Worms · Speyer → FRA</span><strong>ab 89 €</strong><small>direkter Flughafentransfer</small></article>
-        <article class="price-card"><span>Stuttgart · Karlsruhe → FRA</span><strong>ab 149 €</strong><small>Langstrecke zum Frankfurt Flughafen</small></article>
-        <article class="price-card"><span>Köln → FRA</span><strong>ab 149 €</strong><small>Langstrecke zum Frankfurt Flughafen</small></article>
+        <article class="price-card"><span>Frankfurt → FRA</span><strong>ab 29 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Mainz · Wiesbaden · Darmstadt → FRA</span><strong>ab 39 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Offenbach · Neu-Isenburg · Bad Vilbel → FRA</span><strong>ab 45 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Taunus · Hochheim · Bad Soden · Kelkheim → FRA</span><strong>ab 45 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Hanau · Großkrotzenburg · Wetterau · Aschaffenburg → FRA</span><strong>ab 55 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Gießen · Marburg · Fulda → FRA</span><strong>ab 69 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Mannheim · Heidelberg · Worms · Speyer → FRA</span><strong>ab 89 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Stuttgart · Karlsruhe → FRA</span><strong>ab 149 €</strong><small>Abholgebiet & Preis</small></article>
+        <article class="price-card"><span>Köln → FRA</span><strong>ab 149 €</strong><small>Abholgebiet & Preis</small></article>
       </div>
+      <div class="price-custom-note"><strong>Ihr Abholort ist nicht dabei?</strong><span>Fragen Sie Ihre individuelle Strecke an. Weitere Abholorte sind im Rahmen unserer Verfügbarkeit möglich.</span><div class="hero-actions"><a class="btn btn-whatsapp" data-whatsapp>Jetzt Preis per WhatsApp anfragen</a><a class="btn btn-dark" href="tel:+4915567568589">Jetzt anrufen</a></div></div>
     </div>
   </section>
 
   <section class="section section-dark">
     <div class="wrap">
-      <div class="section-head"><span class="eyebrow">Fahrzeuge</span><h2>Passend zur Fahrt.</h2><p>Klare Größen, klare Infos – damit Sie direkt sehen, was zu Personen und Gepäck passt.</p></div>
+      <div class="section-head"><span class="eyebrow">Fahrzeuge</span><h2>Bequem zum und vom Flughafen – mit Platz für Sie und Ihr Gepäck.</h2><p>Wählen Sie die passende Fahrzeuggröße für Ihre Fahrt. Kindersitze sind auf Anfrage verfügbar.</p></div>
       <div class="fleet-grid">
-        <article class="vehicle-card is-visible"><div class="vehicle-visual"><img alt="Schwarze E-Klasse" src="assets/e-class.png"/></div><div class="vehicle-copy"><span class="badge">E-Klasse</span><h3>1–4 Personen · 2–4 Koffer</h3><p>Ideal für Einzelpersonen, Paare und kleinere Gruppen mit klassischem Flughafengepäck.</p><div class="vehicle-features"><span>1–4 Personen</span><span>2–4 Koffer</span><span>ruhig & komfortabel</span><span>klassische Fahrt</span></div><a class="btn btn-light" href="fahrzeuge.html">Fahrzeuge ansehen</a></div></article>
-        <article class="vehicle-card is-visible"><div class="vehicle-visual"><img alt="Schwarze V-Klasse" src="assets/v-class.png"/></div><div class="vehicle-copy"><span class="badge">V-Klasse / Großraumfahrzeug</span><h3>1–8 Personen · 4–8 Koffer</h3><p>Ideal für Familien, Gruppen und Fahrten mit mehr Gepäck oder zusätzlichem Platzbedarf.</p><div class="vehicle-features"><span>1–8 Personen</span><span>4–8 Koffer</span><span>Familie</span><span>Gruppe</span></div><a class="btn btn-light" href="fahrzeuge.html">Fahrzeuge ansehen</a></div></article>
+        <article class="vehicle-card is-visible"><div class="vehicle-visual"><img alt="Schwarze E-Klasse" src="assets/e-class.png"/></div><div class="vehicle-copy"><span class="badge">E-Klasse</span><h3>1–4 Personen · 2–4 Koffer</h3><p>Ideal für Einzelpersonen, Paare und kleinere Gruppen mit klassischem Flughafengepäck.</p><div class="vehicle-features"><span>Kindersitz auf Anfrage</span><span>komfortable Fahrt</span><span>Direkttransfer</span><span>FRA & HHN</span></div><a class="btn btn-light" href="fahrzeuge.html">Fahrzeuge ansehen</a></div></article>
+        <article class="vehicle-card is-visible"><div class="vehicle-visual"><img alt="Schwarze V-Klasse" src="assets/v-class.png"/></div><div class="vehicle-copy"><span class="badge">V-Klasse / Großraumfahrzeug</span><h3>1–8 Personen · 4–8 Koffer</h3><p>Ideal für Familien, Gruppen und Fahrten mit mehr Gepäck oder zusätzlichem Platzbedarf.</p><div class="vehicle-features"><span>Kindersitz auf Anfrage</span><span>mehr Gepäckraum</span><span>Familien & Gruppen</span><span>FRA & HHN</span></div><a class="btn btn-light" href="fahrzeuge.html">Fahrzeuge ansehen</a></div></article>
       </div>
     </div>
-  </section>
+  
+      <div class="fleet-advice"><strong>Unsicher, welches Fahrzeug ausreicht?</strong><p>Teilen Sie uns Personenzahl und Gepäck mit – wir empfehlen Ihnen die passende Fahrzeuggröße.</p><div class="hero-actions"><a class="btn btn-whatsapp" data-whatsapp>Per WhatsApp beraten lassen</a><a class="btn btn-light" href="tel:+4915567568589">Jetzt anrufen</a></div></div></section>
 
   <section class="section faq-section" id="faq">
     <div class="wrap faq-wrap">
@@ -346,7 +385,7 @@
       </div>
 
       <div class="faq-list">
-        <details class="faq-item"><summary>Was kostet ein Flughafentransfer zum Frankfurt Airport?</summary><p>Fahrten aus Frankfurt zum Flughafen Frankfurt starten bei uns ab 29 €. Der genaue Preis hängt von Abholort, Ziel, Personenzahl und Fahrzeug ab. Den konkreten Preis erhalten Sie vor der Buchung.</p></details>
+        <details class="faq-item"><summary>Was kostet ein Flughafentransfer zum Frankfurt Airport?</summary><p>Fahrten aus Frankfurt zum Flughafen Frankfurt starten bei uns ab 29 € pro Fahrzeug und einfacher Fahrt. Der konkrete Preis hängt von Abholort, Ziel und benötigter Fahrzeuggröße ab und wird vor der Buchung bestätigt.</p></details>
         <details class="faq-item"><summary>Kann ich einen Flughafentransfer auch kurzfristig buchen?</summary><p>Ja. Kurzfristige Anfragen sind je nach Fahrzeug- und Fahrerverfügbarkeit möglich. Am schnellsten erreichen Sie uns per WhatsApp oder telefonisch.</p></details>
         <details class="faq-item"><summary>Bekomme ich den Preis vor der Buchung genannt?</summary><p>Ja. Sie erhalten den konkreten Preis vor Ihrer Bestätigung, damit die Kosten vor Fahrtbeginn transparent sind.</p></details>
         <details class="faq-item"><summary>Wie funktioniert die Buchung per WhatsApp?</summary><p>Abholort, Ziel, Datum und Personenzahl eintragen und die Anfrage mit einem Klick in WhatsApp öffnen. Weitere Details wie Gepäck, Flugnummer oder Kindersitze können dort direkt abgestimmt werden.</p></details>
@@ -359,7 +398,7 @@
       <details class="faq-more">
         <summary>Mehr anzeigen</summary>
         <div class="faq-list">
-          <details class="faq-item"><summary>Kann ich auch nachts oder früh morgens zum Flughafen fahren?</summary><p>Ja. Früh- und Nachtfahrten sind 24/7 auf Anfrage möglich, abhängig von der aktuellen Fahrzeug- und Fahrerverfügbarkeit.</p></details>
+          <details class="faq-item"><summary>Kann ich auch nachts oder früh morgens zum Flughafen fahren?</summary><p>Ja. Anfragen sind rund um die Uhr möglich und auch Fahrten bieten wir 24/7 an – abhängig von der aktuellen Fahrzeug- und Fahrerverfügbarkeit.</p></details>
           <details class="faq-item"><summary>Wo werde ich am Flughafen abgeholt?</summary><p>Der konkrete Treffpunkt wird vor der Abholung direkt mit Ihnen abgestimmt. Ihre Flugnummer hilft dabei, die Abholung besser zu koordinieren.</p></details>
           <details class="faq-item"><summary>Kann ich Hin- und Rückfahrt gleichzeitig buchen?</summary><p>Ja. Sie können bei der Anfrage direkt eine Rückfahrt ergänzen und beide Fahrten zusammen abstimmen.</p></details>
           <details class="faq-item"><summary>Kann ich direkt zu Hause abgeholt werden?</summary><p>Ja. Der Transfer kann direkt an Ihrer gewünschten Adresse starten und ohne Umstieg zum vereinbarten Ziel führen.</p></details>
@@ -370,35 +409,7 @@
     </div>
   </section>
 
-<section class="section sd-reviews3" id="kundenbewertungen">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Kundenbewertungen</span>
-        <h2>5/5 Sterne · 30+ Google Rezensionen</h2>
-        <p>Lesen Sie, was unsere Fahrgäste über ihren Flughafentransfer sagen.</p>
-      </div>
-      <div class="sd-review-grid3">
-        <a class="sd-review-card3" href="https://www.google.com/maps/search/?api=1&query=SD%20Flughafentransfer%20Skyline%20Drive%20GmbH" target="_blank" rel="noopener">
-          <div class="sd-stars3">★★★★★</div>
-          <strong>5/5 Sterne bei Google</strong>
-          <p>Öffnen Sie unser Google-Unternehmensprofil und lesen Sie die aktuellen Kundenrezensionen.</p>
-          <span class="review-link">Google Rezensionen ansehen →</span>
-        </a>
-        <article class="sd-review-card3 sd-review-center3">
-          <div class="sd-stars3">★★★★★</div>
-          <blockquote>„Pünktlich, höflich, preiswert. Kann Ich nur empfehlen.“</blockquote>
-          <strong>Mark K.</strong>
-          <small>Google Rezension · 5 Sterne</small>
-        </article>
-        <a class="sd-review-card3" href="https://g.page/r/CQssm-DfUmlzECA/review" target="_blank" rel="noopener">
-          <div class="sd-stars3">★★★★★</div>
-          <strong>Schon mit uns gefahren?</strong>
-          <p>Teilen Sie Ihre Erfahrung direkt auf Google und helfen Sie anderen Fahrgästen bei der Auswahl.</p>
-          <span class="review-link">Google Bewertung abgeben →</span>
-        </a>
-      </div>
-    </div>
-  </section>
+
 
 </main>
 
@@ -410,7 +421,7 @@
   </div>
 <div class="wrap"><p class="footer-meta" style="margin-top:18px;font-size:11px;line-height:1.55;opacity:.72">Ohne Bestätigung des Fahrpreises und Erhalt einer Buchungsbestätigung besteht keine verbindliche Buchung.</p></div></footer>
 <div class="mobile-sticky"><a class="btn btn-whatsapp" data-whatsapp>Jetzt auf WhatsApp anfragen</a></div>
-<script src="script.js?v=20"></script>
+<script src="script.js?v=21"></script>
 <script>
 (function(){
   const inputs=[...document.querySelectorAll('[data-place-autocomplete]')];
