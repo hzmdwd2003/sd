@@ -235,9 +235,13 @@ toggle?.addEventListener('click',()=>nav?.classList.toggle('is-open'));
     </div>
     <div class="sd-social-row"><div class="sd-social-copy"><strong>${en?'Follow Skyline Drive':'Folgen Sie Skyline Drive'}</strong><span>${en?'Vehicles, updates and airport-transfer insights.':'Fahrzeuge, Einblicke und Neuigkeiten rund um unseren Flughafentransfer.'}</span></div><div class="sd-social-links"><a class="sd-social-link instagram" href="https://www.instagram.com/Skylinedrive_Frankfurt/" target="_blank" rel="noopener">Instagram · @Skylinedrive_Frankfurt</a><span class="sd-social-link facebook pending">Facebook</span></div></div>
   </div>`;
-  const faq=$('#faq');
-  if(faq) faq.insertAdjacentElement('afterend',section);
-  else $('main')?.appendChild(section);
+  const trustSection=$('#warum-sd');
+  if(trustSection) trustSection.insertAdjacentElement('afterend',section);
+  else {
+    const faq=$('#faq');
+    if(faq) faq.insertAdjacentElement('beforebegin',section);
+    else $('main')?.appendChild(section);
+  }
 
   const slider=$('[data-slider3]',section);
   const slideEls=$$('[data-slide3]',slider);
